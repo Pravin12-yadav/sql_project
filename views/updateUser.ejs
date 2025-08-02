@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update user</title>
+</head>
+<body>
+    <h1>Update user:</h1>
+    <form method="post" action="/user/<%=ans.id%>?_method=PATCH">
+        <p>user id:<%=ans.id%></p>
+       <textarea name="username"><%=ans.username%></textarea>
+        <button>submit</button>
+    </form>
+</body>
+</html>
